@@ -32,3 +32,19 @@ For these reasons, I think traditional classrooms are more productive.
 <p style="margin-bottom: 5px;">一つ目の理由は、雑念を最小限に抑えられる点です。実際の教室では、生徒は先生が目の前にいる緊張感から、スマホを触ったり授業と無関係な行動を取ったりしにくくなります。それに対し、オンライン学習にはこうした監視の目がないため、生徒は集中力を失いやすくなります。</p>
 <p style="margin-bottom: 5px;">二つ目の理由は、対面でのやり取りによって円滑なコミュニケーションができることです。先生と生徒は身振り、表情、ボディランゲージを活用し、考えをより分かりやすく伝えられます。こうした視覚的な手がかりが複雑な概念を整理し、学習をより楽しく、引き込まれるものにしてくれます。</p>
 以上の理由から、伝統的な教室の方が学習効果を上げやすいと思います。
+
+
+### <font color="red"> Some people enjoy taking risks and trying new things. Others are not adventurous; they are cautious and prefer to avoid danger. Which behavior do you think is better? Explain why. </font>
+
+<p style="margin-bottom: 5px;">From my perspective, engaging in less dangerous activities is far more preferable for several reasons.</p>
+<p style="margin-bottom: 5px;">First, there are countless fascinating and safe experiences to explore in life. For instance, the world offers an endless variety of delicious cuisines. Why risk eating something potentially harmful when you can enjoy countless safe and tasty options?</p>
+<p style="margin-bottom: 5px;">Second, taking unnecessary risks often leads to severe consequences. For example, some people attempt extreme sports like free climbing without considering the dangers. If they get injured, they might regret their choices for the rest of their lives.</p>
+Therefore, I strongly believe that pursuing safer activities is a wiser and more fulfilling approach to life.
+<br>
+
+(https://www.doubao.com/chat/38435964028608002)
+
+<p style="margin-bottom: 5px;">私の考えでは、危険性の低い活動に従事する方が、いくつもの理由から断然望ましいです。</p>
+<p style="margin-bottom: 5px;">まず、人生には探求できる魅力的で安全な体験が無数に存在します。例えば、世界には数え切れないほど多種多様な美味しい料理が溢れています。安全で美味しい選択肢が無数に楽しめるのに、なぜ体に悪い可能性のあるものを食べて危険を冒す必要があるのでしょうか。</p>
+<p style="margin-bottom: 5px;">次に、不必要なリスクを取ることは往々にして深刻な結果を招きます。例を挙げると、危険を顧みずフリークライミングといったエクストリームスポーツに挑む人もいます。もしけがをしてしまったら、余生ずっと自身の選択を後悔し続ける可能性があります。</p>
+以上のことから、より安全な活動を追い求めることが、賢明で充実した人生の歩み方だと私は強く確信しています。
