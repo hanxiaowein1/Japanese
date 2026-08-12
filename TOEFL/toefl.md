@@ -42,7 +42,7 @@ For these reasons, I think traditional classrooms are more productive.
 Therefore, I strongly believe that pursuing safer activities is a wiser and more fulfilling approach to life.
 <br>
 
-(https://www.doubao.com/chat/38435964028608002)
+[click here to see chatbot anser](../chatbot_answer/danger_or_safe.md)
 
 <p style="margin-bottom: 5px;">私の考えでは、危険性の低い活動に従事する方が、いくつもの理由から断然望ましいです。</p>
 <p style="margin-bottom: 5px;">まず、人生には探求できる魅力的で安全な体験が無数に存在します。例えば、世界には数え切れないほど多種多様な美味しい料理が溢れています。安全で美味しい選択肢が無数に楽しめるのに、なぜ体に悪い可能性のあるものを食べて危険を冒す必要があるのでしょうか。</p>
