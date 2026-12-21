@@ -48,3 +48,17 @@ Therefore, I strongly believe that pursuing safer activities is a wiser and more
 <p style="margin-bottom: 5px;">まず、人生には探求できる魅力的で安全な体験が無数に存在します。例えば、世界には数え切れないほど多種多様な美味しい料理が溢れています。安全で美味しい選択肢が無数に楽しめるのに、なぜ体に悪い可能性のあるものを食べて危険を冒す必要があるのでしょうか。</p>
 <p style="margin-bottom: 5px;">次に、不必要なリスクを取ることは往々にして深刻な結果を招きます。例を挙げると、危険を顧みずフリークライミングといったエクストリームスポーツに挑む人もいます。もしけがをしてしまったら、余生ずっと自身の選択を後悔し続ける可能性があります。</p>
 以上のことから、より安全な活動を追い求めることが、賢明で充実した人生の歩み方だと私は強く確信しています。
+
+
+### <font color="red"> Some people think that family members are the most important influence on young adults. Others believe that friends are the most important influence. Which do you agree with? Explain why. </font>
+<p style="margin-bottom: 5px;">I believe friends are more important to young adults for two key reasons.</p>
+<p style="margin-bottom: 5px;">First, friends often share similar values and interests, which allows young people to engage in meaningful activities and avoid loneliness. In contrast, many young adults struggle to gain understanding or recognition from their parents due to generational gaps.</p>
+<p style="margin-bottom: 5px;">Second, most young adults live far from their relatives, making it difficult for family to offer immediate support during tough times. In such situations, friends—especially those in the same community—can provide emotional and practical help. For example, when I moved to a new city, my friends helped me adapt and overcome challenges.</p>
+That’s why I think friends play a more significant role in young adults’ lives.
+<br>
+
+[click here to see chatbot anser](../chatbot_answer/family_or_friends.md)
+<p style="margin-bottom: 5px;">若者にとって友達の方が重要だと私は考えます。主な理由は二つあります。</p>
+<p style="margin-bottom: 5px;">一つ目の理由は、友達同士は価値観や趣味が似ていることが多いため、若者は充実した活動を共に行い、孤独を感じずに済むからです。それに対し、世代の溝があるため、多くの若者は両親から理解や認めてもらうことに苦労しています。</p>
+<p style="margin-bottom: 5px;">二つ目の理由は、大半の若者が親族から離れて暮らしているため、困難な状況に直面した際、家族からすぐ支えを得るのが難しい点です。このような時、同じ地域に住む友達は特に心の支えや実務的な助けを与えてくれます。例えば私が新しい都市へ引っ越した時、友達が私の環境適応を手伝い、困難を乗り越えさせてくれました。</p>
+以上のことから、友達は若者の人生においてより重要な役割を果たすと私は思います。
