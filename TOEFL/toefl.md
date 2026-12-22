@@ -57,8 +57,22 @@ Therefore, I strongly believe that pursuing safer activities is a wiser and more
 That’s why I think friends play a more significant role in young adults’ lives.
 <br>
 
-[click here to see chatbot anser](../chatbot_answer/family_or_friends.md)
+**[click here to see chatbot anser](../chatbot_answer/family_or_friends.md)**
 <p style="margin-bottom: 5px;">若者にとって友達の方が重要だと私は考えます。主な理由は二つあります。</p>
 <p style="margin-bottom: 5px;">一つ目の理由は、友達同士は価値観や趣味が似ていることが多いため、若者は充実した活動を共に行い、孤独を感じずに済むからです。それに対し、世代の溝があるため、多くの若者は両親から理解や認めてもらうことに苦労しています。</p>
 <p style="margin-bottom: 5px;">二つ目の理由は、大半の若者が親族から離れて暮らしているため、困難な状況に直面した際、家族からすぐ支えを得るのが難しい点です。このような時、同じ地域に住む友達は特に心の支えや実務的な助けを与えてくれます。例えば私が新しい都市へ引っ越した時、友達が私の環境適応を手伝い、困難を乗り越えさせてくれました。</p>
 以上のことから、友達は若者の人生においてより重要な役割を果たすと私は思います。
+
+### <font color="red"> Do you agree or disagree with the following statement? Use details and examples to explain your answer. All children should be required to learn a second language in school. </font>
+<p style="margin-bottom: 5px;">I believe learning a second language is essential for children for two key reasons.</p>
+<p style="margin-bottom: 5px;">First, it enhances brain development. When children learn a second language, they constantly switch between two language systems, which improves their cognitive flexibility and problem-solving skills. For example, studies show that bilingual children often perform better in tasks requiring focus and multitasking.</p>
+<p style="margin-bottom: 5px;">Second, a second language broadens children’s horizons. It opens doors to new cultures, histories, and traditions. For instance, a child learning French can explore French literature, connect with French-speaking peers, and even travel to France with confidence. These experiences enrich their lives and help them become global citizens. </p>
+That’s why I think learning a second language is so important for children.
+<br>
+
+**[click here to see chatbot anser](../chatbot_answer/necessity_of_second_language.md)**
+
+<p style="margin-bottom: 5px;">子どもにとって第二言語を学ぶことは、2つの重要な理由から不可欠だと私は信じています。</p>
+<p style="margin-bottom: 5px;">第一に、それは脳の発達を促します。子どもが第二言語を学ぶとき、彼らは常に2つの言語システムを切り替えているため、認知的柔軟性と問題解決能力が向上します。例えば、バイリンガルの子どもは、集中力やマルチタスクを必要とする作業において、より優れたパフォーマンスを発揮することが研究で示されています。</p>
+<p style="margin-bottom: 5px;">第二に、第二言語は子どもたちの視野を広げます。それは新しい文化、歴史、伝統への扉を開きます。例えば、フランス語を学ぶ子どもは、フランス文学に触れたり、フランス語を話す仲間とつながったり、さらには自信を持ってフランスを旅行したりすることができます。これらの経験は彼らの人生を豊かにし、グローバルな市民になる手助けとなります。</p>
+だからこそ、子どもにとって第二言語を学ぶことはとても重要だと私は思うのです。
