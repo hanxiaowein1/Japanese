@@ -76,3 +76,17 @@ That’s why I think learning a second language is so important for children.
 <p style="margin-bottom: 5px;">第一に、それは脳の発達を促します。子どもが第二言語を学ぶとき、彼らは常に2つの言語システムを切り替えているため、認知的柔軟性と問題解決能力が向上します。例えば、バイリンガルの子どもは、集中力やマルチタスクを必要とする作業において、より優れたパフォーマンスを発揮することが研究で示されています。</p>
 <p style="margin-bottom: 5px;">第二に、第二言語は子どもたちの視野を広げます。それは新しい文化、歴史、伝統への扉を開きます。例えば、フランス語を学ぶ子どもは、フランス文学に触れたり、フランス語を話す仲間とつながったり、さらには自信を持ってフランスを旅行したりすることができます。これらの経験は彼らの人生を豊かにし、グローバルな市民になる手助けとなります。</p>
 だからこそ、子どもにとって第二言語を学ぶことはとても重要だと私は思うのです。
+
+### Some people think that children should be allowed to watch whatever television programs they choose to. Others think that parents should exercise control over the television programs their children watch. Which do you agree with? Explain why.</font>
+<p style="margin-bottom: 5px;">I believe that children should be restricted when they watch television for two key reasons.</p>
+<p style="margin-bottom: 5px;">First, they might accidentally be exposed to violent or inappropriate content. Children tend to imitate what they see, and such exposure could negatively influence their behavior.</p>
+<p style="margin-bottom: 5px;">Second, excessive TV watching reduces opportunities for social interaction. If children spend too much time in front of the screen, they may become withdrawn and struggle to develop communication and collaboration skills. This lack of interaction can harm their social development.</p>
+Therefore, restricting TV watching is essential to ensure children grow up in a healthy and balanced environment.
+<br>
+
+**[click here to see chatbot anser](../chatbot_answer/tv_limitation.md)**
+
+<p style="margin-bottom: 5px;">子供たちのテレビ視聴は、二つの主な理由から制限されるべきだと私は考える。</p>
+<p style="margin-bottom: 5px;">第一に、暴力的あるいは不適切な内容に誤って触れてしまう可能性がある。子供は見たものを真似する傾向があり、そのような接触は行動に悪影響を及ぼす恐れがある。</p>
+<p style="margin-bottom: 5px;">第二に、過度なテレビ視聴は社会的な交流の機会を減少させる。画面の前で過ごす時間が長すぎると、内向的になり、コミュニケーション能力や協調性を身につけるのに苦労するかもしれない。このような交流の不足は、彼らの社会性の発達に悪影響を与えかねない。</p>
+したがって、子供たちが健やかでバランスの取れた環境で育つためには、テレビ視聴の制限が不可欠である。
